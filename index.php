@@ -10,7 +10,7 @@ use Psr\Http\Message\ResponseInterface as Response;
 $app = AppFactory::create();
 
 // Secret token
-$token = 'AkfOEN1DFNpW';
+$token = 'YourVerifyTokenHere';
 
 // Create VerificationRequest instance with your secret token
 $verificationRequest = new VerificationRequest($token);
@@ -71,3 +71,4 @@ $app->map(['GET', 'POST'], '/webhook', function (Request $request, Response $res
 });
 
 $app->run();
+
